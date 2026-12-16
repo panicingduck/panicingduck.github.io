@@ -16,16 +16,15 @@ nav a:hover,.brand:hover,.help a:hover,summary:hover{color:#126397}
 .sky{background:linear-gradient(#87dcff,#cdf5fe 77%);position:relative;isolation:isolate}
 .land{position:absolute;bottom:-1px;left:0;width:100%;height:39%;z-index:-1}
 .sky:before,.sky:after{content:"";position:absolute;background:white;border-radius:100px;width:11%;height:3%;top:16%;left:-2%;box-shadow:2vw -1.2vw 0 -.2vw white;opacity:.76;z-index:-1}
-.sky:after{left:49%;width:8%;top:25%}
-.intro,.game,.help{display:grid;align-items:center;grid-template-columns:1.1fr 1fr;gap:3%}
-.intro{padding:clamp(54px,5vw,80px) 0 clamp(90px,8vw,130px)}
+.sky:after{left:88%;width:8%;top:36%}
+.game,.help{display:grid;align-items:center;grid-template-columns:1.1fr 1fr;gap:3%}
+.intro{text-align:center;padding:clamp(54px,5vw,80px) 0 clamp(90px,8vw,130px)}
 h1,h2{margin:0;font-weight:1000;letter-spacing:-.021em;line-height:1.06}
 .intro h1{font-size:clamp(2.65rem,6.25vw,5.4rem);line-height:.98;letter-spacing:-.037em}
 .intro h1 span{position:relative}
-.intro span:after{content:'';position:absolute;bottom:4%;left:1%;width:100%;height:12%;border-radius:80% 40% 60% 30%;background:#ffce2d;transform:rotate(-2deg);z-index:-1}
-.cta span:after{display:none}
-.intro p,.game p{font-size:clamp(1.1rem,1.55vw,1.35rem);max-width:40ch;margin:1.3em 0}
-.duck{width:100%;height:auto;transform:translateY(5%)}
+.intro h1 span:after{content:'';position:absolute;bottom:4%;left:1%;width:100%;height:12%;border-radius:80% 40% 60% 30%;background:#ffce2d;transform:rotate(-2deg);z-index:-1}
+.intro .cta,.intro p{margin-inline:auto}
+.intro p,.game p{font-size:clamp(1.1rem,1.55vw,1.35rem);max-width:40ch;margin-block:1.3em}
 .cta{background:var(--ink);color:white;width:fit-content;gap:20px;font-weight:1000;border-radius:17px;padding:12px 23px;box-shadow:0 5px 0 #08172a;transition:transform .16s}
 .cta span{font-size:1.4em;line-height:1}
 .cta:hover{transform:translateY(-3px)}
@@ -59,13 +58,12 @@ article .date{color:#486088;font-size:1rem}
 }
 @media(max-width:700px){
 .bar{flex-direction:column;padding:8px 0;gap:4px}
-.brand img{width:39px;height:auto}nav{font-size:1rem;gap:32px}
-.intro,.help,.game{grid-template-columns:100%;gap:24px}
-.intro{text-align:center;padding:38px 0 54px;gap:8px}
-.intro h1{font-size:min(12.2vw,4.25rem)}
+nav{font-size:1rem;gap:32px}
+.help,.game{grid-template-columns:100%;gap:24px}
+.intro{text-align:center;padding:38px 0 76px}
+.intro h1{font-size:min(12.2vw,4.25rem);line-height:1.1}
 .intro p{margin:21px auto 17px;max-width:33ch}
-.duck{width:min(80%,330px);margin:auto}
-.sky:after{left:83%;top:48%}.sky:before{top:48%}
+.sky:after{left:83%;top:9%}.sky:before{top:9%}
 .land{height:25%}
 .game{border-radius:25px;margin:20px auto 55px;padding:30px 4% 37px;text-align:center;gap:26px;width:93%}
 .logo{margin:0 auto 8px;width:245px;max-width:95%}
